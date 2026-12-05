@@ -11,11 +11,11 @@
 [![PyPI](https://img.shields.io/pypi/v/meok-watermark-attest-mcp)](https://pypi.org/project/meok-watermark-attest-mcp/) [![Python](https://img.shields.io/pypi/pyversions/meok-watermark-attest-mcp)](https://pypi.org/project/meok-watermark-attest-mcp/)
 
 
-**EU AI Act Article 50 watermarking + transparency MCP. Built for the 2 November 2026 cliff.**
+**EU AI Act Article 50 watermarking + transparency MCP. Article 50 applied 2 August 2026; marking grace to 2 December 2026 (EUR-Lex).**
 
 > EU AI Act Article 50 watermarking compliance MCP — C2PA, content provenance, deepfake disclosure,...
 
-EU AI Act Article 50 watermarking compliance MCP — C2PA, content provenance, deepfake disclosure, AI-content labelling. Hits the November 2026 cliff. By MEOK AI Labs.
+EU AI Act Article 50 watermarking compliance MCP — C2PA, content provenance, deepfake disclosure, AI-content labelling. By MEOK AI Labs.
 
 ---
 
@@ -50,8 +50,6 @@ npx -y @smithery/cli@latest install meok-watermark-attest-mcp --client claude
 - Batch processing
 - API integration
 - **Free** — 10 audits/day, full classifier + disclosure templates
-- **Pro £199/mo** — unlimited + signed attestations + monthly regression checks — [subscribe](https://buy.stripe.com/5kQ6oJ0xS3ce8sl7ew8k91j)
-- **Enterprise £1,499/mo** — content-pipeline integration + custom templates per language/jurisdiction
 - **£499 one-off Article 50 Readiness Pack** — bespoke audit + signed attestation
 
 ## 📖 Documentation
@@ -76,8 +74,6 @@ Need help getting compliant? **[Book a free 15-min diagnostic →](mailto:nichol
 
 Need custom development, SLA guarantees, or white-label deployment?
 
-- **Pro:** £79/mo — Full MCP suite + EU AI Act tracking
-- **Enterprise:** £499/mo — Custom dev + SLA + Dedicated support
 
 [View Pricing →](https://councilof.ai/payg) | [Contact Sales →](mailto:sales@meok.ai)
 
@@ -87,7 +83,7 @@ This server is part of the **[MEOK AI Labs](https://meok.ai)** ecosystem — 26 
 
 | Domain | Purpose |
 |--------|---------|
-| [councilof.ai](https://councilof.ai) | EU AI Act compliance marketplace |
+| [councilof.ai](https://councilof.ai) | Independent AI measurement body — measurement, not certification |
 | [safetyof.ai](https://safetyof.ai) | AI safety & monitoring |
 | [meok.ai](https://meok.ai) | Sovereign AI platform |
 | [cobolbridge.ai](https://cobolbridge.ai) | Legacy modernization |
@@ -115,25 +111,11 @@ Build something that touches users? You need compliance. MEOK ships 38 governanc
 npx meok-setup --pack governance
 ```
 
-Free tier: 10 calls/day per MCP. Pro tier (£79/mo): unlimited + cryptographically signed compliance attestations your auditor verifies independently.
+Free tier: 10 calls/day per MCP.
 
 → Full catalogue: [councilof.ai/catalogue](https://councilof.ai/catalogue)
 → MEOK AI Labs: [meok.ai](https://meok.ai)
 
-<!-- BUY-LADDER:START -->
-
-## 💸 Try MEOK in 30 seconds — instant buy ladder
-
-| Tier | Price | What you get | Stripe |
-|---|---|---|---|
-| Smoke test | **£1** | Signed sample MCP-Hardening report + Article 50 PDF | <https://buy.stripe.com/5kQ6oJ0xS3ce8sl7ew8k91j> |
-| Quick Kit | **£9** | EU AI Act Article 50 implementation guide (C2PA + EU-Icon) | <https://buy.stripe.com/5kQ6oJ0xS3ce8sl7ew8k91j> |
-| Founder Call | **£29** | 30-min 1-on-1 with the founder | <https://buy.stripe.com/5kQ6oJ0xS3ce8sl7ew8k91j> |
-
-> Refundable. UK Stripe — VAT-clean. Builds on the 81-MCP MEOK fleet.
-> Verify any signed report at <https://meok.ai/verify>.
-
-<!-- BUY-LADDER:END -->
 
 
 
